@@ -25,7 +25,7 @@ pip install -r requirements.txt
 # (torch, transformers, qwen-vl-utils, Pillow)
 
 # 2. Download model weights into ./models/qwen2-vl-2b
-huggingface-cli download Qwen/Qwen2-VL-2B-Instruct --local-dir models/qwen2-vl-2b
+bash scripts/001-download-model.sh
 ```
 
 On Apple Silicon, the scripts auto-select the `mps` backend with `float16`. On other machines they fall back to CUDA, then CPU.
